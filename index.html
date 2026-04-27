@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="login-page" class="login-container">
+        <div class="login-box">
+            <h1>Sign In</h1>
+            <input type="email" placeholder="Email or phone number" id="email">
+            <input type="password" placeholder="Password" id="password">
+            <button onclick="handleLogin()">Sign In</button>
+            <div class="login-help">
+                <label><input type="checkbox" checked> Remember me</label>
+                <span>Need help?</span>
+            </div>
+        </div>
+    </div>
+
+    <div id="main-app" class="hidden">
+        <nav class="navbar" id="navbar">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" class="logo">
+            <div class="nav-links">
+                <span class="active">Home</span>
+                <span>TV Shows</span>
+                <span>Movies</span>
+                <span>Latest</span>
+                <span>My List</span>
+            </div>
+        </nav>
+
+        <header class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">INTERSTELLAR</h1>
+                <p class="hero-description">A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival.</p>
+                <div class="hero-btns">
+                    <button class="play-btn">▶ Play</button>
+                    <button class="info-btn">ⓘ More Info</button>
+                </div>
+            </div>
+        </header>
+
+        <div id="movie-rows-container">
+            </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
